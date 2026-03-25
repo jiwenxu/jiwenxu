@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 你好，我是Jiwenxu
 
-<!--
-**jiwenxu/jiwenxu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 主页！这里是我记录技术探索与生活随笔的地方。
 
-Here are some ideas to get you started:
+### 📝 关于我
+- 💻 **职业**: [程序员]
+- 🌱 **兴趣**: 读读书，写写字,写点小程序
+- 📍 **坐标**: Shandong China
+- ✨ **座右铭**: 莫将心事挂心头，便是人间好时节。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 我的个人网站
+我正在维护一个静态博客，记录我的**工作经验**与**生活随笔**。
+
+👉 **欢迎访问**: [依宇空间](https://jiwenxu.github.io) 
+*(把这里的链接换成你刚才搭建好的网站地址)*
+
+### 🛠️ 技术栈
+- **博客框架**: Hexo
+- **语言**: Markdown, HTML, CSS
+- **工具**: Git, VS Code
+
+---
+> "文字是时间的标本。"
